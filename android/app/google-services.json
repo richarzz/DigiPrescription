@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "569387100729",
+    "firebase_url": "https://prescription-richard-herman.firebaseio.com",
+    "project_id": "prescription-richard-herman",
+    "storage_bucket": "prescription-richard-herman.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569387100729:android:a7edecc66cdb70164b7be8",
+        "android_client_info": {
+          "package_name": "com.digitalprescription.prescription_richard_herman"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "569387100729-m7rcp9q9qjfmos6s70gu7l9uqdvu9g9c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtZfwBlVNz35eyqoV_D-us6TeT7VUkmOg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "569387100729-m7rcp9q9qjfmos6s70gu7l9uqdvu9g9c.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+<<<<<<< HEAD
+              "client_id": "569387100729-v2sa9idgbskd25oslf3elfj99iplqpn1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.richard.prescription"
+=======
+              "client_id": "569387100729-hbhl8rb5de0hsvnn28k9dub7ui3qcmqa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.prescriptionRichardHerman"
+>>>>>>> 7ffaaa602103fccb1c40c2316640e6648625805c
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
