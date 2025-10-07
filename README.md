@@ -1,4 +1,4 @@
-# prescription_richard_herman
+# prescription_richard
 
 A new Flutter application.
 
